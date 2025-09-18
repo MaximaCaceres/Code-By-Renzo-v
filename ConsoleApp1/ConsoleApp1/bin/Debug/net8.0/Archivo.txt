@@ -1,0 +1,8 @@
+<multa>
+	<patente>ABC123</patente>
+	<importe>12000</importe>
+</multa>
+<multa>
+	<patente>123ABC</patente>
+	<importe>10000</importe>
+</multa>
